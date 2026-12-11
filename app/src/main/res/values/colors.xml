@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_text_primary">#1D1B20</color>
+    <color name="widget_text_secondary">#49454F</color>
+    <color name="widget_colon_dim">#331D1B20</color>
+    <color name="widget_text_on_dark">#F5EFF7</color>
+    <color name="widget_text_on_dark_secondary">#CAC4D0</color>
+    <color name="widget_colon_dim_on_dark">#33F5EFF7</color>
+</resources>

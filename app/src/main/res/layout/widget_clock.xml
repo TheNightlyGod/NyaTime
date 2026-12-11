@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg_frosted"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:paddingStart="12dp"
+    android:paddingTop="8dp"
+    android:paddingEnd="12dp"
+    android:paddingBottom="8dp">
+
+    <!-- Main digits row -->
+    <LinearLayout
+        android:id="@+id/widget_digits_row"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ViewFlipper
+            android:id="@+id/flipper_h1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:autoStart="true"
+            android:flipInterval="180" />
+
+        <ViewFlipper
+            android:id="@+id/flipper_h2"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="2dp"
+            android:layout_weight="1"
+            android:autoStart="true"
+            android:flipInterval="180" />
+
+        <!-- Animated blinking colon -->
+        <ViewFlipper
+            android:id="@+id/flipper_colon_hm"
+            android:layout_width="18dp"
+            android:layout_height="match_parent"
+            android:autoStart="true"
+            android:flipInterval="550">
+
+            <TextView
+                android:id="@+id/colon_hm_on"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:text=":"
+                android:textColor="@color/widget_text_primary"
+                android:textSize="30sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/colon_hm_off"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:text=":"
+                android:textColor="@color/widget_colon_dim"
+                android:textSize="30sp"
+                android:textStyle="bold" />
+        </ViewFlipper>
+
+        <!-- Static non-blinking colon fallback -->
+        <TextView
+            android:id="@+id/colon_hm_static"
+            android:layout_width="18dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text=":"
+            android:textColor="@color/widget_text_primary"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <ViewFlipper
+            android:id="@+id/flipper_m1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:autoStart="true"
+            android:flipInterval="180" />
+
+        <ViewFlipper
+            android:id="@+id/flipper_m2"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="2dp"
+            android:layout_weight="1"
+            android:autoStart="true"
+            android:flipInterval="180" />
+
+        <!-- Optional Seconds Colon + Digits -->
+        <TextView
+            android:id="@+id/colon_ms_static"
+            android:layout_width="14dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text=":"
+            android:textColor="@color/widget_text_primary"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <ViewFlipper
+            android:id="@+id/flipper_s1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0.85"
+            android:autoStart="false"
+            android:flipInterval="500"
+            android:visibility="gone" />
+
+        <ViewFlipper
+            android:id="@+id/flipper_s2"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="2dp"
+            android:layout_weight="0.85"
+            android:autoStart="false"
+            android:flipInterval="500"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <!-- Bottom info row: date + AM/PM + quick shuffle button -->
+    <LinearLayout
+        android:id="@+id/widget_footer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/widget_date_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/widget_text_secondary"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/widget_ampm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:textColor="@color/widget_text_secondary"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+    </LinearLayout>
+
+</LinearLayout>

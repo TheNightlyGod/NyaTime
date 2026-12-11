@@ -1,0 +1,497 @@
+﻿[
+    {
+        "id":  "3d-num",
+        "name":  "3d Num",
+        "ext":  "gif",
+        "width":  46,
+        "height":  64,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "ai-1",
+        "name":  "Ai 1",
+        "ext":  "png",
+        "width":  82,
+        "height":  140,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "asoul",
+        "name":  "Asoul",
+        "ext":  "gif",
+        "width":  45,
+        "height":  100,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "booru-ffsr",
+        "name":  "Booru Ffsr",
+        "ext":  "gif",
+        "width":  68,
+        "height":  150,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "booru-helltaker",
+        "name":  "Booru Helltaker",
+        "ext":  "gif",
+        "width":  92,
+        "height":  134,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "booru-huggboo",
+        "name":  "Booru Huggboo",
+        "ext":  "gif",
+        "width":  68,
+        "height":  150,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "booru-jaypee",
+        "name":  "Booru Jaypee",
+        "ext":  "gif",
+        "width":  77,
+        "height":  176,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "booru-koe",
+        "name":  "Booru Koe",
+        "ext":  "gif",
+        "width":  74,
+        "height":  160,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "booru-lisu",
+        "name":  "Booru Lisu",
+        "ext":  "gif",
+        "width":  66,
+        "height":  152,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "booru-mjg",
+        "name":  "Booru Mjg",
+        "ext":  "gif",
+        "width":  80,
+        "height":  129,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "booru-mof",
+        "name":  "Booru Mof",
+        "ext":  "gif",
+        "width":  38,
+        "height":  60,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "booru-nandroid",
+        "name":  "Booru Nandroid",
+        "ext":  "gif",
+        "width":  113,
+        "height":  250,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "booru-r6gdrawfriends",
+        "name":  "Booru R6gdrawfriends",
+        "ext":  "gif",
+        "width":  69,
+        "height":  149,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "booru-rfck",
+        "name":  "Booru Rfck",
+        "ext":  "gif",
+        "width":  60,
+        "height":  109,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "booru-smtg",
+        "name":  "Booru Smtg",
+        "ext":  "gif",
+        "width":  68,
+        "height":  150,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "booru-snyde",
+        "name":  "Booru Snyde",
+        "ext":  "gif",
+        "width":  68,
+        "height":  150,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "booru-the-collection",
+        "name":  "Booru The Collection",
+        "ext":  "gif",
+        "width":  68,
+        "height":  150,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "booru-touhoulat",
+        "name":  "Booru Touhoulat",
+        "ext":  "gif",
+        "width":  115,
+        "height":  249,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "booru-townofgravityfalls",
+        "name":  "Booru Townofgravityfalls",
+        "ext":  "gif",
+        "width":  72,
+        "height":  150,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "booru-twifanartsfw",
+        "name":  "Booru Twifanartsfw",
+        "ext":  "gif",
+        "width":  68,
+        "height":  150,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "booru-ve",
+        "name":  "Booru Ve",
+        "ext":  "gif",
+        "width":  132,
+        "height":  250,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "booru-vivi",
+        "name":  "Booru Vivi",
+        "ext":  "gif",
+        "width":  120,
+        "height":  200,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "booru-vp",
+        "name":  "Booru Vp",
+        "ext":  "gif",
+        "width":  68,
+        "height":  150,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "booru-yuyuyui",
+        "name":  "Booru Yuyuyui",
+        "ext":  "gif",
+        "width":  129,
+        "height":  109,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "bully",
+        "name":  "Bully",
+        "ext":  "png",
+        "width":  141,
+        "height":  200,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "capoo-1",
+        "name":  "Capoo 1",
+        "ext":  "png",
+        "width":  96,
+        "height":  90,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "capoo-2",
+        "name":  "Capoo 2",
+        "ext":  "png",
+        "width":  36,
+        "height":  115,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "cat-girls-yay",
+        "name":  "Cat Girls Yay",
+        "ext":  "gif",
+        "width":  46,
+        "height":  100,
+        "frames":  65,
+        "animated":  true
+    },
+    {
+        "id":  "eva",
+        "name":  "Eva",
+        "ext":  "png",
+        "width":  180,
+        "height":  400,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "food",
+        "name":  "Food",
+        "ext":  "gif",
+        "width":  64,
+        "height":  90,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "gelbooru",
+        "name":  "Gelbooru",
+        "ext":  "gif",
+        "width":  68,
+        "height":  150,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "green",
+        "name":  "Green",
+        "ext":  "gif",
+        "width":  45,
+        "height":  100,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "kasuterura-1",
+        "name":  "Kasuterura 1",
+        "ext":  "gif",
+        "width":  35,
+        "height":  70,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "kasuterura-2",
+        "name":  "Kasuterura 2",
+        "ext":  "gif",
+        "width":  35,
+        "height":  70,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "kasuterura-3",
+        "name":  "Kasuterura 3",
+        "ext":  "gif",
+        "width":  50,
+        "height":  100,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "kasuterura-4",
+        "name":  "Kasuterura 4",
+        "ext":  "gif",
+        "width":  50,
+        "height":  100,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "kawaii-wave",
+        "name":  "Kawaii Wave",
+        "ext":  "gif",
+        "width":  45,
+        "height":  100,
+        "frames":  12,
+        "animated":  true
+    },
+    {
+        "id":  "kyun",
+        "name":  "Kyun",
+        "ext":  "gif",
+        "width":  15,
+        "height":  32,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "love-and-deepspace",
+        "name":  "Love And Deepspace",
+        "ext":  "png",
+        "width":  73,
+        "height":  173,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "miku",
+        "name":  "Miku",
+        "ext":  "png",
+        "width":  165,
+        "height":  250,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "minecraft",
+        "name":  "Minecraft",
+        "ext":  "gif",
+        "width":  112,
+        "height":  112,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "moebooru",
+        "name":  "Moebooru",
+        "ext":  "gif",
+        "width":  45,
+        "height":  100,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "morden-num",
+        "name":  "Morden Num",
+        "ext":  "gif",
+        "width":  54,
+        "height":  52,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "nixietube-1",
+        "name":  "Nixietube 1",
+        "ext":  "gif",
+        "width":  76,
+        "height":  148,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "nixietube-2",
+        "name":  "Nixietube 2",
+        "ext":  "gif",
+        "width":  99,
+        "height":  108,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "normal-1",
+        "name":  "Normal 1",
+        "ext":  "gif",
+        "width":  64,
+        "height":  64,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "normal-2",
+        "name":  "Normal 2",
+        "ext":  "gif",
+        "width":  115,
+        "height":  120,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "original-new",
+        "name":  "Original New",
+        "ext":  "gif",
+        "width":  68,
+        "height":  150,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "original-old",
+        "name":  "Original Old",
+        "ext":  "gif",
+        "width":  68,
+        "height":  150,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "shimeji",
+        "name":  "Shimeji",
+        "ext":  "png",
+        "width":  222,
+        "height":  250,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "shimmie2",
+        "name":  "Shimmie2",
+        "ext":  "gif",
+        "width":  70,
+        "height":  120,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "sketch-1",
+        "name":  "Sketch 1",
+        "ext":  "png",
+        "width":  79,
+        "height":  100,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "sketch-2",
+        "name":  "Sketch 2",
+        "ext":  "png",
+        "width":  30,
+        "height":  76,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "yousa-ling",
+        "name":  "Yousa Ling",
+        "ext":  "gif",
+        "width":  200,
+        "height":  300,
+        "frames":  1,
+        "animated":  false
+    },
+    {
+        "id":  "yuki-catboy",
+        "name":  "Yuki Catboy",
+        "ext":  "png",
+        "width":  118,
+        "height":  192,
+        "frames":  1,
+        "animated":  false
+    }
+]

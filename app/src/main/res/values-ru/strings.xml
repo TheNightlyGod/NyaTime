@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NyaTime</string>
+    <string name="widget_name">NyaTime Живые часы</string>
+    <string name="widget_description">Живой анимированный виджет часов с 55 темами, настройкой каждой цифры и режимами рандома.</string>
+
+    <string name="mode_single">Одна тема</string>
+    <string name="mode_per_digit">По цифрам</string>
+    <string name="mode_random_all">Общий рандом</string>
+    <string name="mode_random_each">Полный рандом</string>
+
+    <string name="mode_single_desc">Единая тема для всех цифр часов</string>
+    <string name="mode_per_digit_desc">Нажмите на любую цифру выше, чтобы выбрать ей свою тему</string>
+    <string name="mode_random_all_desc">Одна случайная тема для всего виджета</string>
+    <string name="mode_random_each_desc">Каждая цифра получает свою уникальную случайную тему</string>
+
+    <string name="reroll_now">Перемешать</string>
+    <string name="add_widget">Добавить виджет</string>
+    <string name="save_widget">Применить</string>
+    <string name="widget_pinned_hint">Запрос отправлен! Разместите виджет на рабочем столе.</string>
+    <string name="widget_pin_unsupported">Удерживайте рабочий стол и выберите виджет NyaTime вручную.</string>
+    <string name="widget_applied">Виджет обновлён!</string>
+
+    <string name="search_themes">Поиск среди 55 тем…</string>
+    <string name="filter_all">Все</string>
+    <string name="filter_animated">GIF</string>
+    <string name="badge_gif">GIF</string>
+
+    <string name="section_themes">Темы цифр</string>
+    <string name="section_style">Оформление виджета</string>
+    <string name="section_live_engine">Движок живых виджетов</string>
+    <string name="section_auto_shuffle">Авто-рандом</string>
+
+    <string name="bg_transparent">Прозрачный</string>
+    <string name="bg_tonal">Material You</string>
+    <string name="bg_frosted">Стекло</string>
+    <string name="bg_dark">Тёмный</string>
+
+    <string name="opt_living_digits">Живые цифры</string>
+    <string name="opt_living_digits_desc">GIF-анимация и мягкое покачивание прямо в лаунчере (0% заряда)</string>
+    <string name="opt_blinking_colon">Мигающее двоеточие</string>
+    <string name="opt_blinking_colon_desc">Плавная пульсация разделителя каждую секунду</string>
+    <string name="opt_24h">24-часовой формат</string>
+    <string name="opt_show_date">Показывать дату</string>
+    <string name="opt_show_seconds">Живые секунды (ЧЧ:ММ:СС)</string>
+    <string name="opt_show_seconds_desc">Обновление каждую секунду при включённом экране</string>
+    <string name="opt_turbo_live">Турбо-режим (Live Engine)</string>
+    <string name="opt_turbo_live_desc">Мгновенные тики без задержек через фоновый сервис (спит при выкл. экране)</string>
+
+    <string name="shuffle_manual">Вручную</string>
+    <string name="shuffle_1m">1 мин</string>
+    <string name="shuffle_15m">15 мин</string>
+    <string name="shuffle_1h">1 час</string>
+
+    <string name="slot_h1">Ч1</string>
+    <string name="slot_h2">Ч2</string>
+    <string name="slot_m1">М1</string>
+    <string name="slot_m2">М2</string>
+    <string name="slot_s1">С1</string>
+    <string name="slot_s2">С2</string>
+    <string name="editing_slot">Выбрана цифра: %1$s</string>
+
+    <string name="service_channel_name">Движок живых часов</string>
+    <string name="service_channel_desc">Поддерживает плавное обновление виджетов NyaTime при включённом экране.</string>
+    <string name="service_notif_title">NyaTime Живые часы</string>
+    <string name="service_notif_text">Живое обновление виджета активно, пока включён экран</string>
+
+    <string name="exact_alarm_hint">Разрешите точные будильники в настройках для минутной точности</string>
+    <string name="open_settings">Настройки</string>
+    <string name="settings_title">Настройки виджета</string>
+    <string name="close">Готово</string>
+    <string name="no_themes_found">Темы не найдены</string>
+</resources>

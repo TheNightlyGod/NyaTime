@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NyaTime</string>
+    <string name="widget_name">NyaTime Live Clock</string>
+    <string name="widget_description">Live animated cute digit clock widget with 55 themes, per-digit mixing, and random modes.</string>
+
+    <string name="mode_single">Single</string>
+    <string name="mode_per_digit">Per Digit</string>
+    <string name="mode_random_all">Random All</string>
+    <string name="mode_random_each">Full Random</string>
+
+    <string name="mode_single_desc">One theme for all digits</string>
+    <string name="mode_per_digit_desc">Tap any digit above to customize it individually</string>
+    <string name="mode_random_all_desc">One random theme for the whole clock</string>
+    <string name="mode_random_each_desc">Every single digit gets a different random theme</string>
+
+    <string name="reroll_now">Shuffle Now</string>
+    <string name="add_widget">Add Widget</string>
+    <string name="save_widget">Apply to Widget</string>
+    <string name="widget_pinned_hint">Widget request sent! Place it on your home screen.</string>
+    <string name="widget_pin_unsupported">Long-press your home screen and add NyaTime from Widgets.</string>
+    <string name="widget_applied">Widget updated!</string>
+
+    <string name="search_themes">Search 55 themes…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_animated">GIF</string>
+    <string name="badge_gif">GIF</string>
+
+    <string name="section_themes">Themes</string>
+    <string name="section_style">Widget Style</string>
+    <string name="section_live_engine">Live Animation Engine</string>
+    <string name="section_auto_shuffle">Auto-Shuffle</string>
+
+    <string name="bg_transparent">Clear</string>
+    <string name="bg_tonal">Material You</string>
+    <string name="bg_frosted">Frosted</string>
+    <string name="bg_dark">Dark</string>
+
+    <string name="opt_living_digits">Living Digits</string>
+    <string name="opt_living_digits_desc">Play GIF animations &amp; gentle bounce natively in widget (0% battery)</string>
+    <string name="opt_blinking_colon">Blinking Colon</string>
+    <string name="opt_blinking_colon_desc">Smooth pulsing separator every second</string>
+    <string name="opt_24h">24-Hour Format</string>
+    <string name="opt_show_date">Show Date</string>
+    <string name="opt_show_seconds">Live Seconds (HH:MM:SS)</string>
+    <string name="opt_show_seconds_desc">Real-time ticking seconds while screen is on</string>
+    <string name="opt_turbo_live">Turbo Live Engine</string>
+    <string name="opt_turbo_live_desc">Zero-delay widget ticks via lightweight foreground service (pauses when screen is off)</string>
+
+    <string name="shuffle_manual">Manual</string>
+    <string name="shuffle_1m">1 min</string>
+    <string name="shuffle_15m">15 min</string>
+    <string name="shuffle_1h">1 hour</string>
+
+    <string name="slot_h1">H1</string>
+    <string name="slot_h2">H2</string>
+    <string name="slot_m1">M1</string>
+    <string name="slot_m2">M2</string>
+    <string name="slot_s1">S1</string>
+    <string name="slot_s2">S2</string>
+    <string name="editing_slot">Editing digit: %1$s</string>
+
+    <string name="service_channel_name">Live Clock Engine</string>
+    <string name="service_channel_desc">Keeps NyaTime widgets ticking smoothly while your screen is on.</string>
+    <string name="service_notif_title">NyaTime Live Clock</string>
+    <string name="service_notif_text">Live widget updates active while screen is on</string>
+
+    <string name="exact_alarm_hint">Enable Exact Alarms in system settings for pinpoint minute ticks</string>
+    <string name="open_settings">Settings</string>
+    <string name="settings_title">Widget Settings</string>
+    <string name="close">Done</string>
+    <string name="no_themes_found">No matching themes</string>
+</resources>
